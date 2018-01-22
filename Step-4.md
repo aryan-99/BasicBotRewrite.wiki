@@ -1,5 +1,4 @@
-## Step 4
-We will now install discord.py 
+## Installing discord.py 
 * Before starting this step, make sure you have the latest version of Python installed ([Download Python](https://www.python.org/downloads/))
 * Also ensure that you have installed Python to PATH - failing to do so will lead in errors later on
 * Open command prompt and type in this:
