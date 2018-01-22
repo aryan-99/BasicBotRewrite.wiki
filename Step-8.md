@@ -10,3 +10,7 @@
 * Finally, we can test the bot. Go to your server and your bot should now be online as long as your command prompt is running. Type in ``ping`` with your prefix (Example: ``=ping``) and boom!
 
 ![Step 8 Part 3](https://i.imgur.com/L3Ghnl6.png)
+
+> ----------------------------------------------
+
+### Congratulations! You are now running your own bot. Check out some useful links by clicking [here](https://github.com/hades-99/BasicBotRewrite/wiki/Useful-Links)
