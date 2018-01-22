@@ -1,0 +1,1 @@
+# Click [here](https://github.com/hades-99/BasicBotRewrite/wiki/Step-1) to proceed to Step 1
