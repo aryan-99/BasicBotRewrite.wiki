@@ -1,5 +1,4 @@
-## Step 3
-We will now invite your new bot to a server you are an owner of, or have Administrator permissions in.
+## Inviting your bot to your server
 * Copy your bot's **Client ID** as shown in Step 2
 * Paste this link in a new browser tab, and replace **INSERT_ID_HERE** with your bot's **Client ID**:
 > https://discordapp.com/oauth2/authorize?client_id=INSERT_ID_HERE&permissions=8&scope=bot
