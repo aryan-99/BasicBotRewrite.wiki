@@ -9,3 +9,7 @@
 
 * If that displays the same error, then replace `python3` with `py`
 * If the error persists, this means either you do not have administrator access or that you have not installed python to PATH
+
+> ----------------------------------------------
+
+### Proceed to [Step 6](https://github.com/hades-99/BasicBotRewrite/wiki/Step-6)
