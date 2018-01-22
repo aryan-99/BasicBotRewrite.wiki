@@ -8,5 +8,9 @@
 ![Step 2 Part 2](https://i.imgur.com/4drz57P.png)
 ![Step 2 Part 3](https://i.imgur.com/PYtu8Sq.png)
 
+> ----------------------------------------------
+
+### Proceed to [Step 3](https://github.com/hades-99/BasicBotRewrite/wiki/Step-3)
+
 
 
