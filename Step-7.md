@@ -11,3 +11,7 @@
 * Change the bot token to the token you have copied previously in Step 2
 
 ![Step 7 Part 3](https://i.imgur.com/zxJEcbG.png)
+
+> ----------------------------------------------
+
+### Proceed to [Step 8](https://github.com/hades-99/BasicBotRewrite/wiki/Step-8)
