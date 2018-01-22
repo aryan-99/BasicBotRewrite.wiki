@@ -1,6 +1,4 @@
-## Step 2
-
-We will now create a bot user for your new application.
+## Creating a Bot User
 * Scroll down and click on **Create a Bot User**
 
 ![Step 2 Part 1](https://i.imgur.com/R3LVEOS.png)
