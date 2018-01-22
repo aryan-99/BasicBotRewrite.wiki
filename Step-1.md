@@ -1,6 +1,4 @@
-# BasicBot (discord.py [rewrite])
-## Step 1
-You must create an application for the bot to run on. 
+## Creating a Discord application 
 * Go to [Discord Developers](https://discordapp.com/developers)
 * Click on **My Apps**
 
