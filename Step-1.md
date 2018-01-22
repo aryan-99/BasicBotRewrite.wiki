@@ -13,3 +13,7 @@
 * Click on **Create App**
 
 ![Step 1 Part 3](https://i.imgur.com/gc4gMWx.png)
+
+> ----------------------------------------------
+
+### Proceed to [Step 3](https://github.com/hades-99/BasicBotRewrite/wiki/Step-3)
