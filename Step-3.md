@@ -10,3 +10,6 @@
 
 ![Step 3 Part 2](https://i.imgur.com/87kMycI.png)
 
+> ----------------------------------------------
+
+### Proceed to [Step 4](https://github.com/hades-99/BasicBotRewrite/wiki/Step-4)
