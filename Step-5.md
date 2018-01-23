@@ -4,8 +4,8 @@
 * Click on BasicBot.py (ignore the Source Code files)
 * Make sure the tag at the left says **Latest Release**
 
-![Step 6 Part 1](https://i.imgur.com/gjuEC4i.png)
+![Step 5 Part 1](https://i.imgur.com/gjuEC4i.png)
 
 > ----------------------------------------------
 
-### Proceed to [Step 7](https://github.com/hades-99/BasicBotRewrite/wiki/Step-7)
+### Proceed to [Step 6](https://github.com/hades-99/BasicBotRewrite/wiki/Step-6)
