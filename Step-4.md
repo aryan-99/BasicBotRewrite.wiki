@@ -14,4 +14,4 @@
 
 > ----------------------------------------------
 
-### Proceed to [Step 6](https://github.com/hades-99/BasicBotRewrite/wiki/Step-6)
+### Proceed to [Step 5](https://github.com/hades-99/BasicBotRewrite/wiki/Step-5)
