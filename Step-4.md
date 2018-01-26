@@ -3,7 +3,7 @@
 * Also ensure that you have installed Python to PATH - failing to do so will lead in errors later on
 * Open command prompt and type this in:
 
-> `python3 -m pip install -U https://github.com/Rapptz/discord.py/archive/master.zip#egg=discord.py[voice]` (remove `[voice]` to update without voice support)
+> `python3 -m pip install -U git+https://github.com/Rapptz/discord.py@rewrite#egg=discord.py[voice]` (remove `[voice]` to update without voice support)
 
 * If this error pops up, then simply replace `python` with `python3`:
 
