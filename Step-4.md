@@ -7,7 +7,7 @@
 ```
 python3 -m pip install -U git+https://github.com/Rapptz/discord.py@rewrite#egg=discord.py[voice]
 ```
-*To install discord.py without voice support, simply remove "[voice]" - I recommend you install with voice though, as you may have use for it later
+* To install discord.py without voice support, simply remove "[voice]" - I recommend you install with voice though, as you may have use for it later
 * If this error pops up, then simply replace `python` with `python3`:
 
 ```
